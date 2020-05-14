@@ -1,0 +1,4 @@
+-Starting to use the new data and demographics found
+- Putting them into different places such as maps and graphs
+-Using the code based off of the code from by the demonstration in class last week.
+- The new data are things like economic impact, recoveries and possible increase over time
