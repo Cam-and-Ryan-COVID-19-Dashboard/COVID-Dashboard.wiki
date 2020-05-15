@@ -1,0 +1,1 @@
+I was not able to get the data working but I included a map with the deaths with false data just to act as a template for later so that I can use it later.
