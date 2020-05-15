@@ -1,0 +1,1 @@
+Researching W3 schools on how to create a radio-button that switches the map from deaths to recovered to confirmed. Researching W3 Schools.
