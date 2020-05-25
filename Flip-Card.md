@@ -1,0 +1,1 @@
+I created a flip card. I found out and figured out how to complete the flip card from W3 Schools. For some reason the picture is very large and my GitHub was not working. These flip cards show some interesting and non-interesting facts about the coronavirus.
