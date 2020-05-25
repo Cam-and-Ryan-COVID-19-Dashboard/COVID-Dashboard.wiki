@@ -1,0 +1,1 @@
+I created a timeline of cases from data by John Hopkins University. This was created in google sheets and I wrangled and filtered the data. This shows the upward trend in cases. 
