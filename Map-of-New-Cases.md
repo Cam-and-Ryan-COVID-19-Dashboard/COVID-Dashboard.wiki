@@ -1,0 +1,1 @@
+I created a map of new cases using google sheets and wrangling and filtering the data. I did this by the techniques you taught in class for out Unit 2. This is an interactive map. I did this because I was not able to do the map you showed last class. 
